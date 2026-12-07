@@ -1,7 +1,7 @@
 url: https://api.amm.unrealassetstore.com/user/ready
-status: up
-code: 200
-responseTime: 323
-lastUpdated: 2026-12-07T03:56:29.645Z
+status: down
+code: 503
+responseTime: 400
+lastUpdated: 2026-12-07T12:08:59.250Z
 startTime: 2024-10-13T09:43:31.192Z
 generator: Upptime <https://github.com/upptime/upptime>
